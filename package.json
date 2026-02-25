@@ -1,12 +1,31 @@
 {
   "name": "ncrypt",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+  "description": "Cryptographic access control for documents in shared Git repositories using Nostr identity",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "ncrypt": "dist/cli.js"
   },
-  "keywords": [],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": ["nostr", "nip-44", "nip-46", "encryption", "cli"],
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "dependencies": {
+    "commander": "^12.1.0",
+    "nostr-tools": "^2.10.4",
+    "simple-git": "^3.27.0",
+    "ws": "^8.18.0",
+    "yaml": "^2.6.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/ws": "^8.5.13",
+    "typescript": "^5.7.0",
+    "vitest": "^2.1.0"
+  }
 }
